@@ -1,0 +1,2258 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Original_data' inline='true' name='federated.1pdouzb03v6t0l12cvdb100zqs1s' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Original_data' name='textscan.1t65lds049o059192mrt60raefnr'>
+            <connection class='textscan' directory='C:/Users/NachiketDixit/OneDrive - upGrad Education Private Limited/MasterClass/Master Class 1' filename='Original_data.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1t65lds049o059192mrt60raefnr' name='Original_data.csv' table='[Original_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='GENDER' ordinal='0' />
+            <column datatype='integer' name='AGE' ordinal='1' />
+            <column datatype='string' name='Do you invest in Investment Avenues?' ordinal='2' />
+            <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)' ordinal='3' />
+            <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)' ordinal='4' />
+            <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)' ordinal='5' />
+            <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)' ordinal='6' />
+            <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)' ordinal='7' />
+            <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)' ordinal='8' />
+            <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Gold)' ordinal='9' />
+            <column datatype='string' name='Do you invest in Stock Market?' ordinal='10' />
+            <column datatype='string' name='What are the factors considered by you while investing in any instrument?' ordinal='11' />
+            <column datatype='string' name='What is your investment objective?' ordinal='12' />
+            <column datatype='string' name='What is your purpose behind investment?' ordinal='13' />
+            <column datatype='string' name='How long do you prefer to keep your money in any investment instrument?' ordinal='14' />
+            <column datatype='string' name='How often do you monitor your investment?' ordinal='15' />
+            <column datatype='string' name='How much return do you expect from any investment instrument?' ordinal='16' />
+            <column datatype='string' name='Which investment avenue do you mostly invest in?' ordinal='17' />
+            <column datatype='string' name='What are your savings objectives?' ordinal='18' />
+            <column datatype='string' name='Reasons for investing in Equity Market' ordinal='19' />
+            <column datatype='string' name='Reasons for investing in Mutual Funds' ordinal='20' />
+            <column datatype='string' name='Reasons for investing in Government Bonds' ordinal='21' />
+            <column datatype='string' name='Reasons for investing in Fixed Deposits ' ordinal='22' />
+            <column datatype='string' name='Your sources of information for investments is ' ordinal='23' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>GENDER</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[GENDER]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>GENDER</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AGE</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[AGE]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>AGE</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Do you invest in Investment Avenues?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Do you invest in Investment Avenues?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Do you invest in Investment Avenues?</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Gold)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Gold)</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Do you invest in Stock Market?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Do you invest in Stock Market?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Do you invest in Stock Market?</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What are the factors considered by you while investing in any instrument?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[What are the factors considered by you while investing in any instrument?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What are the factors considered by you while investing in any instrument?</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What is your investment objective?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[What is your investment objective?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What is your investment objective?</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What is your purpose behind investment?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[What is your purpose behind investment?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What is your purpose behind investment?</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>How long do you prefer to keep your money in any investment instrument?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[How long do you prefer to keep your money in any investment instrument?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>How long do you prefer to keep your money in any investment instrument?</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>How often do you monitor your investment?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[How often do you monitor your investment?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>How often do you monitor your investment?</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>How much return do you expect from any investment instrument?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[How much return do you expect from any investment instrument?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>How much return do you expect from any investment instrument?</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Which investment avenue do you mostly invest in?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Which investment avenue do you mostly invest in?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Which investment avenue do you mostly invest in?</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>What are your savings objectives?</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[What are your savings objectives?]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>What are your savings objectives?</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Reasons for investing in Equity Market</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Reasons for investing in Equity Market]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Reasons for investing in Equity Market</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Reasons for investing in Mutual Funds</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Reasons for investing in Mutual Funds]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Reasons for investing in Mutual Funds</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Reasons for investing in Government Bonds</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Reasons for investing in Government Bonds]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Reasons for investing in Government Bonds</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Reasons for investing in Fixed Deposits </remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Reasons for investing in Fixed Deposits ]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Reasons for investing in Fixed Deposits </remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Your sources of information for investments is </remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Your sources of information for investments is ]</local-name>
+            <parent-name>[Original_data.csv]</parent-name>
+            <remote-alias>Your sources of information for investments is </remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Avenue_Investment' datatype='string' name='[Do you invest in Investment Avenues?]' role='dimension' type='nominal' />
+      <column caption='Stock_Invest' datatype='string' name='[Do you invest in Stock Market?]' role='dimension' type='nominal' />
+      <column caption='Gender' datatype='string' name='[GENDER]' role='dimension' type='nominal' />
+      <column caption='holding_tenure_cat' datatype='string' name='[How long do you prefer to keep your money in any investment instrument?]' role='dimension' type='nominal' />
+      <column caption='Expected_ROI' datatype='string' name='[How much return do you expect from any investment instrument?]' role='dimension' type='nominal' />
+      <column caption='Invetment_monitor' datatype='string' name='[How often do you monitor your investment?]' role='dimension' type='nominal' />
+      <column caption='Reasons for investing in Fixed Deposits' datatype='string' name='[Reasons for investing in Fixed Deposits ]' role='dimension' type='nominal' />
+      <column caption='Factor_Invest' datatype='string' name='[What are the factors considered by you while investing in any instrument?]' role='dimension' type='nominal' />
+      <column caption='Saving_Obj' datatype='string' name='[What are your savings objectives?]' role='dimension' type='nominal' />
+      <column caption='Debenture_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]' role='measure' type='quantitative' />
+      <column caption='Equity_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]' role='measure' type='quantitative' />
+      <column caption='FD_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]' role='measure' type='quantitative' />
+      <column caption='Gold_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' role='measure' type='quantitative' />
+      <column caption='GovtBond_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)]' role='measure' type='quantitative' />
+      <column caption='MFund_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)]' role='measure' type='quantitative' />
+      <column caption='PPF_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)]' role='measure' type='quantitative' />
+      <column caption='Invest_Obj' datatype='string' name='[What is your investment objective?]' role='dimension' type='nominal' />
+      <column caption='Invest_purpose' datatype='string' name='[What is your purpose behind investment?]' role='dimension' type='nominal' />
+      <column caption='invest_avenue_freq' datatype='string' name='[Which investment avenue do you mostly invest in?]' role='dimension' type='nominal' />
+      <column caption='Source_of_info' datatype='string' name='[Your sources of information for investments is ]' role='dimension' type='nominal' />
+      <column caption='Original_data.csv' datatype='table' name='[__tableau_internal_object_id__].[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]' role='measure' type='quantitative' />
+      <column-instance column='[How much return do you expect from any investment instrument?]' derivation='None' name='[none:How much return do you expect from any investment instrument?:nk]' pivot='key' type='nominal' />
+      <folders-common>
+        <folder name='Investment Objective'>
+          <folder-item name='[What is your investment objective?]' type='field' />
+          <folder-item name='[What is your purpose behind investment?]' type='field' />
+        </folder>
+        <folder name='Ranking of Investments'>
+          <folder-item name='[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]' type='field' />
+          <folder-item name='[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]' type='field' />
+          <folder-item name='[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]' type='field' />
+          <folder-item name='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' type='field' />
+          <folder-item name='[What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)]' type='field' />
+          <folder-item name='[What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)]' type='field' />
+          <folder-item name='[What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)]' type='field' />
+        </folder>
+        <folder name='Reasons - Investment'>
+          <folder-item name='[Reasons for investing in Equity Market]' type='field' />
+          <folder-item name='[Reasons for investing in Fixed Deposits ]' type='field' />
+          <folder-item name='[Reasons for investing in Government Bonds]' type='field' />
+          <folder-item name='[Reasons for investing in Mutual Funds]' type='field' />
+        </folder>
+      </folders-common>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/NACHIK~1/AppData/Local/Temp/TableauTemp/#TableauTemp_15s6uxc1016foy173eqhm16frgbg.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='01/16/2026 05:30:44 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>GENDER</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[GENDER]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>GENDER</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>AGE</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[AGE]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>AGE</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Do you invest in Investment Avenues?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Do you invest in Investment Avenues?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Do you invest in Investment Avenues?</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What do you think are the best options for investing your money? (Rank in order of preference) (Gold)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What do you think are the best options for investing your money? (Rank in order of preference) (Gold)</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Do you invest in Stock Market?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Do you invest in Stock Market?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Do you invest in Stock Market?</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What are the factors considered by you while investing in any instrument?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[What are the factors considered by you while investing in any instrument?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What are the factors considered by you while investing in any instrument?</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What is your investment objective?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[What is your investment objective?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What is your investment objective?</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What is your purpose behind investment?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[What is your purpose behind investment?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What is your purpose behind investment?</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>How long do you prefer to keep your money in any investment instrument?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[How long do you prefer to keep your money in any investment instrument?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>How long do you prefer to keep your money in any investment instrument?</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>How often do you monitor your investment?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[How often do you monitor your investment?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>How often do you monitor your investment?</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>How much return do you expect from any investment instrument?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[How much return do you expect from any investment instrument?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>How much return do you expect from any investment instrument?</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Which investment avenue do you mostly invest in?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Which investment avenue do you mostly invest in?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Which investment avenue do you mostly invest in?</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>What are your savings objectives?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[What are your savings objectives?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>What are your savings objectives?</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Reasons for investing in Equity Market</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Reasons for investing in Equity Market]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Reasons for investing in Equity Market</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Reasons for investing in Mutual Funds</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Reasons for investing in Mutual Funds]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Reasons for investing in Mutual Funds</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Reasons for investing in Government Bonds</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Reasons for investing in Government Bonds]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Reasons for investing in Government Bonds</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Reasons for investing in Fixed Deposits </remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Reasons for investing in Fixed Deposits ]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Reasons for investing in Fixed Deposits </remote-alias>
+              <ordinal>22</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Your sources of information for investments is </remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Your sources of information for investments is ]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Your sources of information for investments is </remote-alias>
+              <ordinal>23</ordinal>
+              <family>Original_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='false' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:How much return do you expect from any investment instrument?:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;10\%-20\%&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;30\%-40\%&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;20\%-30\%&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Original_data.csv' id='Original_data.csv_DBEA47224B9B4CBD9665DEF7EDB3BDB1'>
+            <properties context=''>
+              <relation connection='textscan.1t65lds049o059192mrt60raefnr' name='Original_data.csv' table='[Original_data#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='GENDER' ordinal='0' />
+                  <column datatype='integer' name='AGE' ordinal='1' />
+                  <column datatype='string' name='Do you invest in Investment Avenues?' ordinal='2' />
+                  <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)' ordinal='3' />
+                  <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)' ordinal='4' />
+                  <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)' ordinal='5' />
+                  <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)' ordinal='6' />
+                  <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)' ordinal='7' />
+                  <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)' ordinal='8' />
+                  <column datatype='integer' name='What do you think are the best options for investing your money? (Rank in order of preference) (Gold)' ordinal='9' />
+                  <column datatype='string' name='Do you invest in Stock Market?' ordinal='10' />
+                  <column datatype='string' name='What are the factors considered by you while investing in any instrument?' ordinal='11' />
+                  <column datatype='string' name='What is your investment objective?' ordinal='12' />
+                  <column datatype='string' name='What is your purpose behind investment?' ordinal='13' />
+                  <column datatype='string' name='How long do you prefer to keep your money in any investment instrument?' ordinal='14' />
+                  <column datatype='string' name='How often do you monitor your investment?' ordinal='15' />
+                  <column datatype='string' name='How much return do you expect from any investment instrument?' ordinal='16' />
+                  <column datatype='string' name='Which investment avenue do you mostly invest in?' ordinal='17' />
+                  <column datatype='string' name='What are your savings objectives?' ordinal='18' />
+                  <column datatype='string' name='Reasons for investing in Equity Market' ordinal='19' />
+                  <column datatype='string' name='Reasons for investing in Mutual Funds' ordinal='20' />
+                  <column datatype='string' name='Reasons for investing in Government Bonds' ordinal='21' />
+                  <column datatype='string' name='Reasons for investing in Fixed Deposits ' ordinal='22' />
+                  <column datatype='string' name='Your sources of information for investments is ' ordinal='23' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Genderwise Behavior'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f1ce63' fontname='Tableau Semibold' fontsize='20'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Original_data' name='federated.1pdouzb03v6t0l12cvdb100zqs1s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pdouzb03v6t0l12cvdb100zqs1s'>
+            <column caption='Gender' datatype='string' name='[GENDER]' role='dimension' type='nominal' />
+            <column caption='Debenture_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]' role='measure' type='quantitative' />
+            <column caption='Equity_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]' role='measure' type='quantitative' />
+            <column caption='FD_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]' role='measure' type='quantitative' />
+            <column caption='Gold_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' role='measure' type='quantitative' />
+            <column caption='GovtBond_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)]' role='measure' type='quantitative' />
+            <column caption='MFund_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)]' role='measure' type='quantitative' />
+            <column caption='PPF_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)]' role='measure' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Debentures):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Gold):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[GENDER]' derivation='None' name='[none:GENDER:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Debentures):qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market):qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits):qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Gold):qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds):qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds):qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund):qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+            <format attr='band-size' scope='cols' value='1' />
+            <format attr='band-size' scope='rows' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='15' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#f1ce63' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#b6992d' />
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</rows>
+        <cols>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{F53EFD8D-D489-461E-959F-E07112961BA4}' />
+    </worksheet>
+    <worksheet name='Understanding Debt'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f1ce63' fontname='Tableau Semibold' fontsize='18' italic='true'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Original_data' name='federated.1pdouzb03v6t0l12cvdb100zqs1s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pdouzb03v6t0l12cvdb100zqs1s'>
+            <column caption='Gender' datatype='string' name='[GENDER]' role='dimension' type='nominal' />
+            <column caption='Expected_ROI' datatype='string' name='[How much return do you expect from any investment instrument?]' role='dimension' type='nominal' />
+            <column caption='Debenture_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]' role='measure' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Debentures)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Debentures):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[GENDER]' derivation='None' name='[none:GENDER:nk]' pivot='key' type='nominal' />
+            <column-instance column='[How much return do you expect from any investment instrument?]' derivation='None' name='[none:How much return do you expect from any investment instrument?:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]'>
+            <groupfilter function='member' level='[none:GENDER:nk]' member='&quot;Male&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='band-size' scope='cols' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='15' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#f1ce63' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#b6992d' />
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Debentures):qk]</rows>
+        <cols>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</cols>
+      </table>
+      <simple-id uuid='{26948097-F896-4053-8ADE-EDBD3EAF00E5}' />
+    </worksheet>
+    <worksheet name='Understanding Equity'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f1ce63' fontname='Tableau Semibold' fontsize='18' italic='true'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Original_data' name='federated.1pdouzb03v6t0l12cvdb100zqs1s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pdouzb03v6t0l12cvdb100zqs1s'>
+            <column caption='Gender' datatype='string' name='[GENDER]' role='dimension' type='nominal' />
+            <column caption='Expected_ROI' datatype='string' name='[How much return do you expect from any investment instrument?]' role='dimension' type='nominal' />
+            <column caption='Equity_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]' role='measure' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[GENDER]' derivation='None' name='[none:GENDER:nk]' pivot='key' type='nominal' />
+            <column-instance column='[How much return do you expect from any investment instrument?]' derivation='None' name='[none:How much return do you expect from any investment instrument?:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]'>
+            <groupfilter function='member' level='[none:GENDER:nk]' member='&quot;Female&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='band-size' scope='cols' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='15' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#f1ce63' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#b6992d' />
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market):qk]</rows>
+        <cols>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</cols>
+      </table>
+      <simple-id uuid='{AA2F6242-3011-4442-9D23-500151182251}' />
+    </worksheet>
+    <worksheet name='Understanding FD'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f1ce63' fontname='Tableau Semibold' fontsize='18' italic='true'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Original_data' name='federated.1pdouzb03v6t0l12cvdb100zqs1s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pdouzb03v6t0l12cvdb100zqs1s'>
+            <column caption='Gender' datatype='string' name='[GENDER]' role='dimension' type='nominal' />
+            <column caption='Expected_ROI' datatype='string' name='[How much return do you expect from any investment instrument?]' role='dimension' type='nominal' />
+            <column caption='FD_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]' role='measure' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[GENDER]' derivation='None' name='[none:GENDER:nk]' pivot='key' type='nominal' />
+            <column-instance column='[How much return do you expect from any investment instrument?]' derivation='None' name='[none:How much return do you expect from any investment instrument?:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]'>
+            <groupfilter function='member' level='[none:GENDER:nk]' member='&quot;Female&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='band-size' scope='cols' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='15' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#f1ce63' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#b6992d' />
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits):qk]</rows>
+        <cols>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</cols>
+      </table>
+      <simple-id uuid='{F4429B34-98FF-4793-8157-0C715F1DE69A}' />
+    </worksheet>
+    <worksheet name='Understanding Gold'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f1ce63' fontname='Tableau Semibold' fontsize='18' italic='true'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Original_data' name='federated.1pdouzb03v6t0l12cvdb100zqs1s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pdouzb03v6t0l12cvdb100zqs1s'>
+            <column caption='Gender' datatype='string' name='[GENDER]' role='dimension' type='nominal' />
+            <column caption='Expected_ROI' datatype='string' name='[How much return do you expect from any investment instrument?]' role='dimension' type='nominal' />
+            <column caption='Gold_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' role='measure' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Gold):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[GENDER]' derivation='None' name='[none:GENDER:nk]' pivot='key' type='nominal' />
+            <column-instance column='[How much return do you expect from any investment instrument?]' derivation='None' name='[none:How much return do you expect from any investment instrument?:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]'>
+            <groupfilter function='member' level='[none:GENDER:nk]' member='&quot;Female&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='band-size' scope='cols' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='15' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#f1ce63' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#b6992d' />
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Gold):qk]</rows>
+        <cols>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</cols>
+      </table>
+      <simple-id uuid='{BC603D44-FDDC-4D76-AEBB-1B6FB2593AA8}' />
+    </worksheet>
+    <worksheet name='Understanding Gold (2)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f1ce63' fontname='Tableau Semibold' fontsize='18' italic='true'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Original_data' name='federated.1pdouzb03v6t0l12cvdb100zqs1s' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pdouzb03v6t0l12cvdb100zqs1s'>
+            <column caption='Gender' datatype='string' name='[GENDER]' role='dimension' type='nominal' />
+            <column caption='Expected_ROI' datatype='string' name='[How much return do you expect from any investment instrument?]' role='dimension' type='nominal' />
+            <column caption='Gold_Rank' datatype='integer' name='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' role='measure' type='quantitative' />
+            <column-instance column='[What do you think are the best options for investing your money? (Rank in order of preference) (Gold)]' derivation='Avg' name='[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Gold):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[GENDER]' derivation='None' name='[none:GENDER:nk]' pivot='key' type='nominal' />
+            <column-instance column='[How much return do you expect from any investment instrument?]' derivation='None' name='[none:How much return do you expect from any investment instrument?:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]'>
+            <groupfilter function='member' level='[none:GENDER:nk]' member='&quot;Female&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+            <format attr='background-color' field='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' value='#000000' />
+            <format attr='band-color' scope='cols' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='band-size' scope='cols' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='15' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#f1ce63' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#b6992d' />
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[avg:What do you think are the best options for investing your money? (Rank in order of preference) (Gold):qk]</rows>
+        <cols>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</cols>
+      </table>
+      <simple-id uuid='{4660CAF7-759F-45DC-BB54-5ED0025EE36B}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Genderwise Behavior'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{35394802-D490-4538-8AD3-74ADA8681121}' />
+    </window>
+    <window class='worksheet' name='Understanding Debt'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</field>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7B0DBB44-0260-40FE-9942-4E92EFA85B2D}' />
+    </window>
+    <window class='worksheet' name='Understanding Equity'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</field>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{147D83C0-B4E0-46FB-942D-2123BA0D5105}' />
+    </window>
+    <window class='worksheet' name='Understanding FD'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</field>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F2554230-9124-4575-A3BF-6DBEAEF00E28}' />
+    </window>
+    <window class='worksheet' name='Understanding Gold'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</field>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BA6AE18E-C6E1-482D-B5D9-8DD2B2721736}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Understanding Gold (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:GENDER:nk]</field>
+            <field>[federated.1pdouzb03v6t0l12cvdb100zqs1s].[none:How much return do you expect from any investment instrument?:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{9DEF71FF-D0CB-44CE-B3C8-5784A7286BA9}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Genderwise Behavior' width='192'>
+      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
+      3782AAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Understanding Debt' width='192'>
+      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
+      /8cyAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Understanding Equity' width='192'>
+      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
+      SUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Understanding FD' width='192'>
+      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
+      AAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Understanding Gold' width='192'>
+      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
+      ba//B8keOBcJ/NytAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Understanding Gold (2)' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAZhklEQVR4nO3dd3hUVf7H8ffUTHrvlSR0EkiAIBBA2hJBsIAi6ALqqqtrFxd0F7FjL4sF
+      CyBFUHD9oYKUFRHiUkMvEUJLIb0nk2RKZn5/4CYGJNl1hmRkvq/nmcfMPXfuPYP3M7ede47C
+      arVaEcJJqQEmTpxIVlZWR9dFiHanBsjKyuLw4cMdXRchbKJSKdFpleffWK3oGxrb/Iz6MtdJ
+      iHYzakICCx9OoLLWBFWV9Jq6sc3PSADEFUOpVLBny3GmvXoArFZCogOZe1snnl+cxczb4ljw
+      zTlmTYlD5eVOdW4Rj795AGVHV1oIe0pOjWPNe2l89uwACnPKqPLw59sFIzmakQtubgzo4slL
+      8/fQPbUb1wwMkz2AuLIc3pPN/e8cwWJuBKuFbRmF3DG0O3t/qoRQD/Q19WSeKudUsYGoUC/Z
+      A4grS1y3EGbdncTs6d3xDPDm8YmRPL/kJM88mIRWCcFRAbzy5BCGhCv4Jj0HhdVqtSYmJrbr
+      VaD+/fuzZ8+edlufcA5+gR70ivE8/8Zk5khePWGeCo7l1JGSGEBWdg3dY7xAqeBcbgVniho6
+      5hDI39+/I1YrrnDlJbVsK6ltOa30/H937i8C4MfyuhblcggknJoEQDg1CYBwahIA4dQkAMKp
+      SQCEU5M7waLDRPhomNLPu0PrIAEQHSbKT8OcscEdWge7BMAvwJMbRkejMBhYtTaLauP56UqV
+      ijEjOxHjq+Lrjac5V2myx+qEsBubzwGULi4smT+G5AgdQeF+BHs0l427sTdzb40npls4S58Z
+      gEbOOISDsXkPENcjjM5uJr4tMFBfUc2Zyv+UKBg7NIqPl2xn+d469qweR4SbmjKlG1qt9ret
+      TKFArdXZWmXxa6xgNtZ3dC3anc0B8PbToVEpcdUomDTjKnTGBhb863y7CzedmsqaBowmM3qL
+      Ak+1ipDuPfHz8/tN6/LwC2PE3a/ZWmXxK4x1NWx4++6Orka7szkAedlVmCwWln12BHVwIKHB
+      bvTqGUxDeTVn8mvo0y2Q7aV6fMwG8uqNlO/Ygbd3x575C/EfNgeg8GQBC7ZU8P3qSeir9Ez7
+      OI87Hx1Bwc6jfLz0ACtfGcp1kxV8tGgX5QbpgUU4FjtcBbLy1pvbWPiRloZ6E6ZGK7OebH4Y
+      ecQtX+KqUVBdZ7Z9VULYmd3uA9TUGn91usnUiEmufgoHJRcmhVOTAAinJgEQTk0CIJyaBEA4
+      NQmAcGp2uAyqYME/xpEYogHggcfWsjf3/HXPyO7hrHwmBSVw7ngBU+fsRK6ICkdiewBc3RnY
+      3Z2HH9zIuXoruYXNN7y6xPtTk1vCw+8cxthgQm6FCUdj8yGQt78Of3cdL8wZxsxbu6JTNZeF
+      B3vQMymS954azOgkf9QqFWlpaURFRdm6WiHswuYAVOeXkzx+FZP/+gMBPaKZOqz5CZ/Vn+6h
+      /01rmLPwBE88nIKX1sqGDRvIycmxdbVC2IXNh0DRcaHcNz6ErHwDkb4a8orqeeiBQZQeOokq
+      KpxAjOgCfdGX11FvlsZwwrHYvAfIzyvlSJ6B6BBXXn7lB745UEVmZjGnixpI35GH0l2HUl/D
+      LY9vpc4kARCOxeY9gLHewNJVR1pM2/Tdyaa/Xz1ZYusqhLhs5D6AcGoSAOHUJADCqUkAhFOT
+      AAinJgEQTs0uzwTfOT2ZWP/zi1q4ZC+ny84PUa/Rabl3WiKxfioWrzjMwZy61hYjRLuzfQ+g
+      duXPt3ZDX1ZLTn4tDb9o8XbrtH5c092Vo8UWFj43uEU7ISEcgc0BcA90I1CnwN/XnerSaoqq
+      Gn8uUTA4KYQVXx5jyeqjqEL9ifbQkpKSQlBQkK2rFcIubA6AsaqWmfN2cShPz6OPDuXmq3yb
+      ytRKBUZjI40WCyYrqKxWTp48SVVVla2rFcIubD4H8PV2Q1+l5+Dxcq6/wYSnm4bRo+KpzS3m
+      8KkKRg2OIkdTh3ttLbn1ZmpM5RgMBnvUXQib2bwHMDVauWlSAgufG0L+wdOsSC+hZ/cg4kJ1
+      LF6yD21MOC/e1ZWn39hNjTSGEw7G5j1ARXEldzy6CYUCrD9v32/N395UPv3B9S3KhHAkdrsP
+      0NoGLhu/cFRyI0w4NQmAcGoSAOHUJADCqUkAhFOzWwAUClAqFRevQKk4/7q4SIgOZ5cAKDUa
+      Vi2ZRP7mifj+YkPv3DeW7K23kbn+Fja+MQSNPVYmhB3ZpTn08DHdMeYVUhMS0mJ6XKQXe9Oz
+      uPOV/eeHSrLHyoSwI5v3ACqdjkcnx/DKkkwsF5T5eruQkBLLvz+7nr9N7YxWLV0jCsdicwBG
+      jelG90AXZt3XDx9PN2ZcG91Utmr5buJGrSDtwXQmT+4lXSMKh2PzIdDOrcdJO3QWnY8HA3r5
+      sH57IS+9MIbCnUcgNoYePqDx8aIou5waw4X7CCE6ls0BqKqsp6qyHqWmljuf3MapMgOfrjxA
+      Q1k1hdsqGD4gFB15PPbvPAyNbS9PiPZkt3GCLSYzP+wqAODwkaKm6V9vOmWvVQhhd3IjTDi1
+      NgMQHe2Dq/r8xX0vXw/6dfW67JUSor20GYDE/p345xvDGDsijm8+GEOsn9zOEleOS54DKJRK
+      gvxc2LP1OG6uPVk4pz8Pzd3Kt/sr27N+QlxWlwyAa4AXy9+4GrefD39OFxl46L6r8HXdyQcb
+      C9qtgkJcTpcMQF1xJWOmfYVSqcBF23ykZDLKtUxx5Wj1HMBisTJ5WgpH197Mjs9vZMfnN3JP
+      WtjFMyoUzHwklS9eH4LHLyZ7+XvyzrxRrFswhnF9/e1cdSFs1+Z9AFdXNW+9uY131+cD0Gi5
+      +G5ul97RpPX2Ii7CHY0C+Pkh+BnT++JdU85rm+uYP3sAW6eup1a6RhEOpM2rQKXlDUyb3pdF
+      84azaN5wJg4MbDmDQslf70rgrY8OYLT8cuNW0KerP+u2nCF9Rzb1Xl7EuLtIYzjhUNrcA+xO
+      P8lDWeea3ufkVLco7zMojoGhCjLig3DTaRmY4Me3h8oBsFqtqJSK8w/LKMBoNrNhwwbS0tLs
+      /DWE+G3aDIDO3ZV7p/chKsAFgKWf7OLDX1wFMlTWMn/1KTTuuvMLVCuZdlsSFcdz2HmomJuu
+      7YologFlSQW5v+w6WggH0GYAbrm5F1kZ53Dp48OefDDWt9yIM48WkHm0AI27Di9NI9/tK2V8
+      XChGs4WlS/YS/Ock/pDgwb1Pb6detn/hYNoMQG2dibxTxSQMjUBTpCehux9su3jsX5O+gRfe
+      PwDA56sPN01//vXtF80rhKNoMwArlu8jRGfh9JITXD/Aj4+/yW6PegnRLloNgIubC8MHhGKq
+      qGFt+knKqyPp192XzHy5EyyuDK0G4NFHh3JtFy0WNzfGjchnQP8wHpu9qb3qJsRl12oAUnr4
+      8vDsNdSHR7NubiJTHtzA9hM17VU3IS67VgOg02l4+ZlRNGp1qDQaZj0ymNWf72f5D0WtfUyI
+      341WA/D8K+n4ubW8WVxRDUEeaopr5Zqm+P1rNQD/3nlx9yVjb0pimNXI6v0VTdPCQj3xcVNT
+      UlJLSXVz91dqrZpOYe4oAJPBxNmCOqQlkHAkNj8UHx4fxspn+1NWbaZbuAvjZ3zFyZ8Hyu6S
+      HMPGl1LILarn3IkCps7ZKb3DCYdicwAKThcw+va1+Pi4s+ydNEK8NU0BiI/0Yt/OM9z/5kEK
+      S+tk4xcO53/uFcJoNGM0NzeJtlisTJ+Wwg+fTqDhVA57zjY0lZlNZlyD/fm/j8bz6VP90Wmk
+      a0ThWC65B1C7ahk7OBz1BRE5eegMx7Jrm94rlQoWL97Fys/28/4/xjFlcAArd1VgsVjYuukY
+      G746REB4ILuWDMdDs1dagwqHcskAqLQaBiaH0qNHEFp9DZl59fToGcIXC3/k0JnmAAz9Q3dm
+      XR9JcW0jfYKUvJurZ/5b48nbup+q0CgmJHqh9tBxYGc2VQ3SNaJwLJcMgKFKzxOvbOeR2SMw
+      HczknfUFTLy1P8lRnkBx03z/3nKCmWeK8fNQ8cSZSvLLDWQ9tQlzvRG9+Rybor1xoZGfzlRh
+      ku1fOJg2T4L/9d1pVj5/NVNnNBDo58KsJ1t2dWgymDl6vLTFtNLSuqa/M0+U2amqQthfmwE4
+      knGW1FuKiApypaxMT36ZoT3qJUS7aLVfoKXPDMb1go7gVq3cx9It0hRCXBkuGQBjTT1vLz6A
+      SqkgMsqHzmFuZGdXkH6sqj3rJ8Rldcn7AI0GEz9mFGD29OLxP3anZ2d/HvxTMj1CXNqzfkJc
+      Vm2eA4wdEcNrr25h2Y/lpE1MYvywCNYdlL2AuDK0GYBtu/OZ9+AQkoaWMjglnDde3nzRPFGR
+      3vi6qykqrKGw0tiiLDral0APJUd+KqehUZrCCcfSZgA2fn2YouxSEmLcWfnFETJOtPz1j4gP
+      Y8ncvpRUmUns5M6E6Ws4UXq+qXS/1M4s/mtv8qsbyT94mjtfPXjRSJJCdKRW2wKNGtWZxEhX
+      YuMDGJwcyp239SY52rXFPPmnCrjmrvU8Mm8HuXVKAjyaMzX1hm4s/HA7kx7ZwlWjuhDiJgPS
+      CMfSyhapZOa9fVGbjSQlR6CorQN3d64fEtpiLovVyrQ/9ue7JddSfzqXfTkNTZ8P8HYht7CW
+      Wn0DlVYVQS5aaQwnHEqrP8lWK7jp1KxYvpdnPzzIoWw9Wm3Lj6jVShYt2kny+FVUBYYxdUgA
+      bm4adFooqWggOtQTLw9XvBWNFBmMMk6wcCitnANYWLkhm/kvjebT9Wdx843jtrRQZvw5o8Vc
+      qaO68bdJ0ZTqLSQEK5l/ppa3XhtH3tb9fLrmJ5bMHsjYKRa2bzpOUZ2cAQjH0upJ8PLFuynL
+      i2PMVSE0VNXxxwfWs+t0XYt5fvz+OPdlFeLnruJMdhXFVUayntxAo8FEdX0j19xbQqC7kqOn
+      KuUEWDicVgNgaWxk3YYTrNtw4pLzmI2NZJ0qbzGtorL5oZi8vCrybKykEJeLXJYRTu1/CICS
+      119K476xvzJEkhC/U//DQ/EWlq44gL5EhkkVV442AzDmukReu6tb03ujwcTb7+xg6ZbCy1ox
+      IdpDm4dAnaJ9mP+PbQyavIYfs6p58b0D3HtnH+SmrrgStLkHqNGbmJLWhRpdMcldfPmyuBK9
+      RYmqPWonxGXWZgBWr9iHz60JjEgJZuGC7WzPMTD/4wPU/HxRX6FWMeXGHgzp6Uvu6WJeW/YT
+      xp/LAiL8eXJGN1RAaV45L36SiQyzLRxJmwcyI0fH44uBBcsOsnRDDvqqOr7alt9U7h/my5DO
+      7nz13RmGT+jD9Uk+TWVde4YwMM6d3YeKOXSyUvoFFQ6nzQBkHi2mQe3C3MdTSV95PbePbnkZ
+      tCy3lPte2Mm5WvDTWckpbb4JFhPmhbunKwnxPhQV61GoVIwYMYKIiAj7fxMhfoM2D4FKSmo4
+      mlVOoL8bQf2CiQlp2RzaaoU/zkjhsQlhzHl6MzuzmwOw7fvjVJ3Np1PnED59fThJk74mPT0d
+      nU5n/28ixG/QZgAm3JDADb3c+XZrDh8syuB0Qcu2QCGxoTw7LZbHntpKnh6CvTWkpMZRnV2A
+      OtCb6go9J3OqsSpDUQImkwmLRVoFCcfQZgC+WLGXzX4ejBwcwd9nprJ/y1Hmr20eOd7dXUX6
+      3hJuuK4HAJ9/to/wcC90lWUUouaBu/qis5qZ9eIOKg1yFiAcS6sBuPP2/twyKoIgDyVqVxdW
+      Ld3L6vTiFvOcOpzHtMcvaO62d/fPf5SQviXLnvUVwq5aPQmeOL4zuZnnuGf2ZtbvL2fnrnMU
+      Vkkv/+LK0WoA/vrU92SWW3n2b8OZPDiIe+5KJiXeo73qJsRl1+oh0JEjhRw5Usir7+0hLNyb
+      oQPC8fPWtlfdhLjs/uvWoPnnqvjsS+kQS1xZpEmbcGoSAOHU7BKATrH+3HRNHIN6+raYrlAo
+      SB0UzdRxsQS4S/tR4XhsDoBvhD9LX0ilf69APnjzGq7u7NZU9ocJibz9QAJDhsWz7OkU1Apb
+      1yaEfdk8TrC+pIqxt6+lUeNCr5QYfN3+s0gFE0bG8OGinSzLqGP352MJd9tNtl4aRAvHYfMe
+      wGgw06lHOJuWjOPIvw7y1cHqpjIPVw1llfXUG0zUWBT4aDXSNaJwKDYHwMPfh0+eH8grL37P
+      rA8zsQBxsX5EBmjJKaqlZ5w/QQFe+FqMnKuXrhGFY7H5ECiuexAB7hrmPTuKecAbr2+h97Up
+      5P94kMUrDrPq5VQm3gafrcigTMYJFg7G5gAc/PEEUcMu6Dlu89qmPwdN+ieeLgrKqqUNkXA8
+      NgegLUaDGRlZVTgquREmnJoEQDg1CYBwahIA4dQkAMKpSQCEU7NLAKJjA3jzuRGM6e3VYnp4
+      51DWLRzHhoXjWPxEv8t/zVWI/5Ht26SrO+8+NZCoMG/2bGi5uM5dAtDW1vDEx5kY9AbpF1Q4
+      HNv3AA11XH/HOg7kNFxUFBnqSVy3EP52dx96RbmjUqmkMZxwKLYHwGrFfIkmPl+t3s+Yezby
+      wbo8Xpw9EC+NVRrDCYdi8yGQzkPH+KGRRPppuSolisxCE/2Hd6P82BlU4aF4mhtwDfSiQW/A
+      0Cg9wwnHYvMeQKVRERvlxebvjlNsUOHvpaGoqJayGjOHMkuJjgsgysvCtFnb0JskAMKx2P5E
+      WIWelxfsbTlx/3/GDa5kzpECW1chxGUj9wGEU5MACKcmARBOTQIgnJoEQDg1CYBwanYJgEqj
+      5rpxXekd3XIAPbVWw4ypiTxzfxLdQmVgPOF4bA+AVseqj8bz/t8H0jOiZQAmTUlmWqo/1QpX
+      Fj87CBfZ3wgHY/sm2Wjmybmb+e5o7QUFCkYMCGPJZ4d555MDuEYHEeWhpWvXrvj4+PzqooRo
+      b3YJwPHsCzf+87RqJXUNJkyNFgxWcFGAwWCgsVEaRgvHYHNTCKVKSYCPKzqNEm8vHR6uKvok
+      R6AvKCPzbBVD+4Xzk7kOz/o6cutNVFWdpVu3bvaouxA2szkA3sHefPLCEFwUDUya0g+U+/Dp
+      GUPxfgOLlu7ng6cH8eFQJa/M302VURrDCcdicwAq8isYe/vXLSeuax43eNLda1ErFRgv9dCA
+      EB3osj+ma7FYMVrkl184JrkwKZyaBEA4NQmAcGoSAOHUJADCqdktAFqNZEn8/ti81SpUal6d
+      N4ZDa29m4z+G4alpLovtHc2J76Zy9NvJbHg9Fc2lFyNEh7A5AF2SohgToyDl+i8ocPNncmpg
+      U1l8jA8/ZZxh1PSvue3Z3cgoYcLR2ByA6AhPzp4oo7rezMHMSmKimjvIDQlyJyU1nk2LxnHP
+      uCg0aukaUTgWmwOgrzfj5aUFwNtLS3198+/88oXbCUldxg2zdnL3HUl4S9eIwsHYPkzqvnN4
+      P9SLuff1ZeIAb2Z8VMTcv4+gKOMnFDGRxLpZ0Pp5U3quklqTtAcSjsXmANSWVHLTI1sYd1UI
+      9z++ib15BlQbT1BXXEXh/lrSUsNxPVvJq29k02C2R5WFsB+7NIY7ebyYt48XN73fvae5Nejy
+      f1bbYxVCXBZy8V44NQmAcGoSAOHUJADCqUkAhFOTAAinJgEQTk0CIJxauw7erlKpGD16NElJ
+      Sb/p8zpPPxI6+dm5VgLAbHSFtLR2XWe3YBeMYUHtus4LKaxWqzUxMZHDhw93aEWE6AhyCCSc
+      mgRAODUJQBvCIn259ZropveDUzsx5y/JXJ3oC8DQYbHcO6kz7hoFKhct1w2PQHHBMjp3Debh
+      O3rz54md8XJRolKrmXxjT568uzddQnQo1CqmTurJzVeHoQACQnwY3lvOdewtOMyH+6Yl8vBt
+      PQjz0YBCIQFozR/GJrDlk3E8MikOgKhu4Xw4K5nKajPvvDSSpO7BPDW1Ez6dwpg+PJiRo7vg
+      ZTHSoiNIrQtzH0xGbTYz/JqezJwUw7UTe/PAuDAs7p4seX4QQ4Z3YWS8C+On9CUxRMOdU3pQ
+      WqLvkO98JZv5l/4Euiro1CuStx5IICElVgLQmuNHcvnTCxlN76+6KoJ9P55k/rJDpJ82c3VK
+      AMbqBs4W1eEX4MWQeBeKrDpig1yaF2IycvuDG3h/zWmq6xtpMFoYPSiCJSsO8saHGWgjg+gV
+      6k5hYTUltY30TIrAUlxGVJcgvHXyv8eenpy7mRc/OUZhlRGDsZHUgRESgNZk51RSY2j+Pddo
+      Vej15x/51NebqCus4JuTZkbEqDF4eVJvdWFSaijvPjeEmyYk8PWCNEZ19SAyPphvFo6j4WQ2
+      b6/JwUWjQt9gwtxoob4RMrZkoY0Op+HUOWI7+RHbJ5pB/aN44/6eHfXVr0hufp6seHcsfb0N
+      zHzvCFoXlQSgNTqdGg9XFUqVEm8PDWfOVJKQEIy/nztJ8Z6czqnm/Q928dKXeVBegcrHlTVr
+      jlGuciVz7ylmv7aLfQVm5j83jG+W7eKpRT9hVSo4kVPFwN6hdOoUiH9jA6dLa3j8ma3sKVOQ
+      seMswd5q3v/0OGGdZCgpe3p69lCKDp7innkZ1DUqOHW6sn1vhP3e3HvvQCYNCKAe+PbNYYx6
+      KJ3dIyP518Jr2JmeydbjtShUKiaPDOWjjzIIOtXIc/encvbAGY6dq8NCHZ7+XigMRiZN7cek
+      qfDDd5m8tfwAC59P5fORKuYv2ENpvQV3P0+S/RqZu78M762FvDunP6u+2N/R/wRXDpUWP1cr
+      8YM78/XgzuQdz2X6a8fAarVaExISrIC8/puXQmF106kvWa7RKP+r5ahUSqury6Xn1f6Xy5GX
+      ba//B8keOBcJ/NytAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>

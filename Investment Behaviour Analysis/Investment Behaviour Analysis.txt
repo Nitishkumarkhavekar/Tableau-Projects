@@ -1,0 +1,64 @@
+Problem Statement: - Test 1 hr 30 minutes.
+=================================================================================
+Company wants to run the ad campaign for promoting the investment on their own.
+Given data is of customer surveys which help you to understand customer behaviour.
+Analyze the data and answer following questions: - 
+
+1. What is trending investment behavior and what is the demography we should target?
+2. What sort of campaign should we run so that we get maximum output?
+3. Analyze the patterns of investment of each customer to know exact target audience, 
+what investment strategies to apply and what should be our step further ahead?
+=================================================================================
+
+Output: - 
+1. I need at least well formatted visualizations related to business problem --> Tableau file.
+2. Documents providing: - Business statement, Business Problems, Project Goal, Data Cleaning Process, Data Analysis, Recommendations to business, Conclusion
+=====================================================================================
+
+Data Cleaning steps: - 
+1. Missing values: - Null Values are not present
+2. Duplicate Values: - No duplicates are found
+3. Fixing Data-Types: -
+4. Fixing Name of columns: - 
+
+Dimensions: -
+Your sources of information for investments is - Source_of_info
+Do you invest in Investment Avenues?           - Avenue_Investment
+Do you invest in Stock Market?                 - Stock_Invest
+How long do you prefer to keep your money in any investment instrument? - holding_tenure_cat
+
+How much return do you expect from any investment instrument? - Expected_ROI
+How often do you monitor your investment? - Invetment_monitor
+What are the factors considered by you while investing in any instrument? - Factor_Invest
+What are your savings objectives? - Saving_Obj
+What is your investment objective? - Invest_Obj
+What is your purpose behind investment? - Invest_purpose
+Which investment avenue do you mostly invest in? - invest_avenue_freq
+----------------------------------------------------------------------------------
+
+Measures: - 
+What do you think are the best options for investing your money? (Rank in order of preference) (Debentures) - Debenture_Rank
+
+What do you think are the best options for investing your money? (Rank in order of preference) (Equity Market) - Equity_Rank
+
+What do you think are the best options for investing your money? (Rank in order of preference) (Fixed Deposits) - FD_Rank
+
+What do you think are the best options for investing your money? (Rank in order of preference) (Gold) - Gold_Rank
+
+What do you think are the best options for investing your money? (Rank in order of preference) (Government Bonds) - GovtBond_Rank
+
+What do you think are the best options for investing your money? (Rank in order of preference) (Mutual Funds) - MFund_Rank
+
+What do you think are the best options for investing your money? (Rank in order of preference) (Public Provident Fund) - PPF_Rank
+
+==============================================================================
+
+
+
+
+
+
+
+
+
+
